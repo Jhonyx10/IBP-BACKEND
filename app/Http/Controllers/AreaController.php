@@ -26,6 +26,7 @@ class AreaController extends Controller
             'longitude' => ['nullable', 'numeric', 'between:-180,180'],
             'geofence'  => ['nullable', new PolygonGeofence],
             'capacity'  => ['sometimes', 'integer', 'min:0'],
+            'task' => ['nullable', 'string', 'max:1000'],
         ]);
 
         return response()->json($this->operations->createArea($operation, $data), 201);
@@ -44,6 +45,7 @@ class AreaController extends Controller
             'longitude' => ['nullable', 'numeric', 'between:-180,180'],
             'geofence'  => ['nullable', new PolygonGeofence],
             'capacity'  => ['sometimes', 'integer', 'min:0'],
+            'task'      => ['nullable', 'string', 'max:1000'],
         ]);
 
         return response()->json($this->operations->updateArea($area, $data));

@@ -18,6 +18,7 @@ class Area extends Model
         'longitude',
         'geofence',
         'capacity',
+        'task',
     ];
 
     protected $casts = [
